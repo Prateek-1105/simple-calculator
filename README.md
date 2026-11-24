@@ -11,4 +11,4 @@ A beginner-friendly calculator program in Python that can perform addition, subt
 ## How to Run
 1. Clone the repo:
    ```bash
-   git clone https://github.com/YOUR-USERNAME/simple-calculator.git
+   git clone https://github.com/Prateek-1105/simple-calculator.git
